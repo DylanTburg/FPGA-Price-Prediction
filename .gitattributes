@@ -1,4 +1,4 @@
-*.cmd text eol=crlf
+*.cmd -text
 *.cbm binary
 generated/integer.json -text
 
