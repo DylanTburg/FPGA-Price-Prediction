@@ -125,7 +125,7 @@ For each local replay build, I compared all 24 bytes of every FPGA response agai
 
 One feature compares the current midpoint with the midpoint 32 updates ago. Until that history exists, the FPGA returns a warmup code. That accounts for 256 replies across eight streams. In the eighth stream, I deliberately broke the sequence at index 203, after 171 predictions. The FPGA then blocked orders and returned 3,893 error replies before reset.
 
-For the twelve-lane predictor, I also used Yosys to prove that the circuit recovers all three scores and picks the same winner as the reference for every combination of the 40 final accumulator bits, including ties.
+I also used Yosys to prove the twelve-lane predictor recovers the correct scores and winner for every combination of the 40 final accumulator bits, including ties.
 
 ### A cable between the PC and the Nexys
 
@@ -142,6 +142,18 @@ It takes 342 groups to get through 4,096 inputs, with only four useful entries i
 ![Prepared prediction rates for the original FPGA, CPU compilers, GPU and optimized FPGA.](figures/comparison.png)
 
 *Both FPGA runs include pipeline fill. The CPU used 16 workers on long streams. The GPU used 4,096 resident rows. With 1,048,576 rows, the GPU reached 2.918 billion predictions per second.*
+
+### Would different hardware change the outcome?
+
+On prepared inputs, I’d put a [96-core EPYC 9654](https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-9654.html) at 1.94 billion predictions per second. That’s 7.8× my i9-9900K’s best median of 248 million and about 9% ahead of my Artix-7.
+
+For that estimate, I used my [eight-worker result](https://github.com/DylanTburg/FPGA-Price-Prediction/blob/4d3a83448e7d1c09263b3389d23529fe82b793e3/evidence/clang-stream.txt) of 214 million per second, one worker per core. I scaled from 8 to 96 cores and from 4.7 to 3.55 GHz, assuming each core does the same work per cycle.
+
+The FPGA would pull ahead again if I could run the same twelve lanes at 250 MHz on an [Alveo UL3524](https://www.amd.com/content/dam/amd/en/documents/products/accelerators/alveo/ul3524/ul3524-alveo-accelerator-card-product-brief.pdf#page=4). That would take me from 1.78 billion predictions per second at 150 MHz to 2.96 billion, a 67% gain. My separate nine-cycle quote engine would go from 60 ns to 36 ns per quote, a 40% drop in latency. That’s just from the clock change. The Alveo also has about 12× as many LUTs as my Artix-7.
+
+Skipping the trip to the CPU could save more. Say a trading firm’s FPGA sends each quote to the CPU over PCIe for a prediction. A [2018 study](https://www.cl.cam.ac.uk/teaching/2425/R02/papers/p327-neugebauer.pdf#page=3) attributed about 900 ns of a 128-byte round trip to PCIe. If my 32-byte quote saw that delay, I’d spend 900 ns moving data and 69 ns on the i9. Running my quote engine [on that FPGA](https://www.xelera.io/post/xelera-silva-redefining-ultra-low-latency-ai-inference) at my original 150 MHz would cut that step from 969 ns to 60 ns.
+
+I haven’t run any of these setups, so treat these numbers as estimates.
 
 ## What the model got right and what it cost
 
@@ -177,6 +189,8 @@ To see what the predictions alone were worth, I tested 4,096 evenly spaced examp
 The model picked a side on 66.5% of the examples. The 0.144 tick improvement over random still left me down 2,638 ticks. If I trained another model for this experiment, I’d start with the price I could actually buy or sell at.
 
 Perhaps the coolest part of this whole project was the visibility. I can pick out bit 50 of a Verilog constant and trace it all the way back to one score in a tree I trained on my PC.
+
+The complete Verilog implementation, training scripts, benchmarks and verification results are available on [GitHub](https://github.com/DylanTburg/FPGA-Price-Prediction).
 
 *For other approaches to boosted trees on FPGAs, see [Summers et al.](https://arxiv.org/abs/2002.02534), [TreeLUT](https://arxiv.org/abs/2501.01511) and [FQTree](https://arxiv.org/abs/2608.12140).*
 
