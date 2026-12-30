@@ -1,0 +1,29 @@
+*.cmd text eol=crlf
+*.cbm binary
+generated/integer.json -text
+
+# Preserve the bytes used for archived CUDA benchmark hashes.
+cuda/benchmark.cu -text
+tools/gpu.py -text
+generated/replay.mem -text
+generated/stress.mem -text
+evidence/gpu/samples.csv -text
+baseline/generated/* -text
+
+# The evidence audit compares these outcomes byte for byte with the baseline.
+generated/outcomes.txt -text
+# Match the LF bytes emitted by the RTL generator during verification.
+generated/*.v text eol=lf
+
+# Keep measurement digests stable when Git for Windows uses autocrlf.
+evidence/** -text
+path/** -text
+baseline/quote100/** -text
+cpp/** -text
+board/* -text
+tools/*.py -text
+rtl/* -text
+generated/model.hpp -text
+*.docx binary
+*.pdf binary
+*.png binary
