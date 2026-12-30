@@ -164,6 +164,9 @@ To regenerate only the final predictor from the frozen integer model, run `py -3
 The original MSVC CPU CSVs transcribe the measured Windows console summaries. The FPGA reports omit the machine name. Saved Clang logs use a placeholder for the local compiler directory. The board summary stores input CRCs and local hashes. Raw response bytes, a programmed-image readback, the original market archives and Vivado build products are excluded. Data provenance and the feature definitions are in [the feature guide](docs/features.md).
 
 
-## Reuse
+## License
 
-This repository carries no explicit software license. The training archives remain with the data provider. The implementation, records and mock orders are a hardware experiment. No live trading connection is included.
+This project is licensed under the [MIT License](LICENSE).
+
+The original training data remains subject to Binance's terms of use.
+This project is a hardware experiment and does not include a live trading connection.
