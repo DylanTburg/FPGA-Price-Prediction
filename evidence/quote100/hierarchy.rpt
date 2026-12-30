@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Sat Dec 26 22:30:57 2026
+| Command      : report_utilization -hierarchical -file build/path/fpga100/hierarchy.rpt
+| Design       : packet_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+-----------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+|    Instance    |     Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+| packet_top     |          (top) |      18290 |      17829 |       0 |  461 | 8002 |     48 |      2 |          0 |
+|   (packet_top) |          (top) |        256 |        256 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   reset_i      |   replay_reset |          2 |          2 |       0 |    0 |    6 |      0 |      0 |          0 |
+|   system_i     |  packet_replay |      18032 |      17571 |       0 |  461 | 7996 |     48 |      2 |          0 |
+|     (system_i) |  packet_replay |        369 |        369 |       0 |    0 |  644 |     48 |      2 |          0 |
+|     dut        |   quote_engine |      17502 |      17041 |       0 |  461 | 7291 |      0 |      0 |          0 |
+|       (dut)    |   quote_engine |      11532 |      11071 |       0 |  461 | 4914 |      0 |      0 |          0 |
+|       forest   | path_predictor |       5970 |       5970 |       0 |    0 | 2377 |      0 |      0 |          0 |
+|     rx_i       |            rx8 |        120 |        120 |       0 |    0 |   32 |      0 |      0 |          0 |
+|     tx_i       |            tx8 |         48 |         48 |       0 |    0 |   29 |      0 |      0 |          0 |
++----------------+----------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

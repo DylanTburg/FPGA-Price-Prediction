@@ -1,0 +1,17 @@
+{
+  "mhz": 150,
+  "bit": "7ba10bb001e1c572faacb582b7d9b1185597415682bd8c6bdc148a5b9f1ff921",
+  "sources": {
+    "generated/integer.json": "e08008548d2badc67b3bb9263b223033fa374cac3d71330453f7a81f0d2d63c3",
+    "path/engine.v": "8bf275a287fa46964e50c4d687e5ba57d852cc28dcdf9e705623215a33e3e5c6",
+    "path/replay.v": "5d0e28cdaa7c410c90f474b966bb03e300d3e4a37bbdaf10409394cd6d617734",
+    "rtl/uart.v": "6f832ace5c2aa23b49a169f7e7980c6bbc7398ca8a7f2c280befc5b1863d2067",
+    "board/nexys.xdc": "79ed23ef62308c6231ccd097b1bc64a976284668932f3952784937ef127f815b",
+    "path/build.tcl": "d7de0709ecc2d975afb9406d35fd573619896439d1d16b0705175ec7871d6aeb",
+    "board/timing.tcl": "d5d3eb6e5f6bb13200cd44733b8ac4b11bda039806d9e561b094b2a481df6be0",
+    "path/specialize.py": "04ccca6ad9c5322ba9df2ef171683781a7d481496aca4df136296a4a76325a4c",
+    "tools/compact.py": "3f2af9f004fee9288e062b591ec03c3f3f85513bd97c5653918abdd8b9318229",
+    "build\\path\\forest.v": "08788728d14d4c9c9ead2298563fe9e0a069c767d5cbf071984901934872f720",
+    "build\\path\\cuts.vh": "e21bd1ce4318cb1e651c8fccdf0727dc429457efb53a48863f40579cfc21f6a0"
+  }
+}

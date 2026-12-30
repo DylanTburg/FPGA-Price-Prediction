@@ -1,0 +1,46 @@
+Windows-11-10.0.26300-SP0 Intel64 Family 6 Model 158 Stepping 13, GenuineIntel
+Fixture 348d8731fb3aa3370f87cae5641146c358d5ceb205043d58d0c9f331f4df87ab
+path/net/server.h 97288fe105bf5da2d478d3955cec1cef4ddada185b612397fec97eff23cc2c12
+path/common.h e96c2798777e1dc6613d2a297d2ca276562c74a23faf0dcceb7486f86df14447
+path/gpu.cu 540b19b740a26dc40b66f803fd8e8c1cc06b08cb00284fbcde80352498aaf602
+path/cpu.cpp 6abef2407a59b6edd894f1df9b3da4f5e700cc67bc7c509d7de52ee9f0e0d0c8
+cpp/benchmark.cpp 95b51c1c8293381dba6ad4f2de8ab92d7fc77d642bf4211b47dd7a2cbe4cf1e3
+cpp/fast_avx.hpp 3c6bb1575601f21869d21fbe150ef7ce9acccff311a5d33860772f573c1b2fa1
+cl /O2 /std:c++17 /EHsc /arch:AVX2 /DUSE_AVX2 /Fobuild\path\cpu.obj /Febuild\path\cpu.exe path/cpu.cpp
+Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35230 for x64
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+cpu.cpp
+Microsoft (R) Incremental Linker Version 14.44.35230.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+/out:build\path\cpu.exe
+build\path\cpu.obj
+Binary b3e01637ced46394cdc2b8ca0e3f7f804dd01837f7ac3642ace48f257ce5c0e1
+build\path\cpu.exe 2
+CPU 2 TSC ticks/ns 3.600 timer median ns 8.333
+PASS stress Indexed32 4096 packets | median stream M/s 11.465 | raw single median/p99 ns 105.000 / 135.000
+PASS stress AVX2 4096 packets | median stream M/s 11.152 | raw single median/p99 ns 105.000 / 158.333
+PASS stress Gather32 4096 packets | median stream M/s 9.289 | raw single median/p99 ns 122.778 / 146.667
+PASS fault Indexed32 4096 packets
+PASS fault AVX2 4096 packets
+PASS fault Gather32 4096 packets
+PASS d9_0 Indexed32 4096 packets | median stream M/s 12.717 | raw single median/p99 ns 95.000 / 112.222
+PASS d9_0 AVX2 4096 packets | median stream M/s 12.851 | raw single median/p99 ns 92.778 / 147.778
+PASS d9_0 Gather32 4096 packets | median stream M/s 10.149 | raw single median/p99 ns 114.444 / 172.222
+PASS d9_1 Indexed32 4096 packets | median stream M/s 12.737 | raw single median/p99 ns 94.444 / 112.778
+PASS d9_1 AVX2 4096 packets | median stream M/s 12.893 | raw single median/p99 ns 91.667 / 128.333
+PASS d9_1 Gather32 4096 packets | median stream M/s 10.130 | raw single median/p99 ns 113.333 / 140.556
+PASS d9_2 Indexed32 4096 packets | median stream M/s 12.690 | raw single median/p99 ns 95.000 / 113.333
+PASS d9_2 AVX2 4096 packets | median stream M/s 12.940 | raw single median/p99 ns 91.667 / 110.556
+PASS d9_2 Gather32 4096 packets | median stream M/s 10.161 | raw single median/p99 ns 113.333 / 128.889
+PASS d10_0 Indexed32 4096 packets | median stream M/s 12.687 | raw single median/p99 ns 95.000 / 111.111
+PASS d10_0 AVX2 4096 packets | median stream M/s 12.928 | raw single median/p99 ns 92.222 / 110.000
+PASS d10_0 Gather32 4096 packets | median stream M/s 10.214 | raw single median/p99 ns 113.333 / 129.444
+PASS d10_1 Indexed32 4096 packets | median stream M/s 12.795 | raw single median/p99 ns 94.444 / 109.444
+PASS d10_1 AVX2 4096 packets | median stream M/s 13.003 | raw single median/p99 ns 92.222 / 130.556
+PASS d10_1 Gather32 4096 packets | median stream M/s 10.257 | raw single median/p99 ns 113.333 / 127.778
+PASS d10_2 Indexed32 4096 packets | median stream M/s 12.839 | raw single median/p99 ns 94.444 / 111.667
+PASS d10_2 AVX2 4096 packets | median stream M/s 13.006 | raw single median/p99 ns 91.667 / 110.000
+PASS d10_2 Gather32 4096 packets | median stream M/s 10.192 | raw single median/p99 ns 112.778 / 128.889
+PASS CPU path

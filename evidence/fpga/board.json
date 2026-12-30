@@ -1,0 +1,37 @@
+{
+  "mode": "twelve150",
+  "tests": [
+    {
+      "set": "replay",
+      "events": 4096,
+      "first": 5,
+      "last": 346,
+      "lanes": 12,
+      "clock_mhz_nominal": 150,
+      "latency_ns_nominal": 33.333333333333336,
+      "peak_mps_nominal": 1800,
+      "padded_slots": 8,
+      "stream_mps_nominal": 1796.4912280701753,
+      "burst_mps_nominal": 1775.7225433526012,
+      "crc32": "F835AE7B",
+      "mock_trades": 2723,
+      "mock_ticks": -2638
+    },
+    {
+      "set": "stress",
+      "events": 4096,
+      "first": 5,
+      "last": 346,
+      "lanes": 12,
+      "clock_mhz_nominal": 150,
+      "latency_ns_nominal": 33.333333333333336,
+      "peak_mps_nominal": 1800,
+      "padded_slots": 8,
+      "stream_mps_nominal": 1796.4912280701753,
+      "burst_mps_nominal": 1775.7225433526012,
+      "crc32": "F239AC1D"
+    }
+  ],
+  "model_sha256": "e08008548d2badc67b3bb9263b223033fa374cac3d71330453f7a81f0d2d63c3",
+  "local_bitfile_sha256": "0110ddd0365d5c4c89e1a5b70dcaf7d94f8d30457cdc4e2954a4f48d9c4d3f50"
+}

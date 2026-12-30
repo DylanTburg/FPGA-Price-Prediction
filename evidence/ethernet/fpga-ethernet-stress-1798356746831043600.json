@@ -1,0 +1,18 @@
+{
+  "target": "fpga",
+  "transport": "ethernet",
+  "set": "stress",
+  "input_sha256": "50f12f2f1d714095f4ec806e57bddeaad113ea12a640cecd80b4bed93a51e642",
+  "output_sha256": "63fe26f15583f44b0cfddf91b53e2a0b67a1a1012ee36de132a43c6d44582db8",
+  "counts": [
+    582,
+    732,
+    970,
+    1780,
+    32,
+    0
+  ],
+  "warmup": 32,
+  "median_us": 350.4,
+  "p99_us": 554.8
+}

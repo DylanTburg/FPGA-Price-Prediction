@@ -1,0 +1,18 @@
+{
+  "target": "fpga",
+  "transport": "ethernet",
+  "set": "d9_0",
+  "input_sha256": "764458c5d23654de29c5dd67b51c973517a04dec23c3dc661f696a4b810287f3",
+  "output_sha256": "8cac82ffc63c49a9c704521aaf97941c9d3605bb411c0552595259a0a53546af",
+  "counts": [
+    1526,
+    801,
+    1600,
+    137,
+    32,
+    0
+  ],
+  "warmup": 32,
+  "median_us": 355.1,
+  "p99_us": 6517.6
+}

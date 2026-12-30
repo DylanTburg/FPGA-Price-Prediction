@@ -1,0 +1,135 @@
+Windows-11-10.0.26300-SP0
+cuda/benchmark.cu SHA256 0a7ce943716c7ffa22ee045da9e83df7f2d451fcc3f8890ff0d175f9233ad916
+tools/gpu.py SHA256 996baa390971e05f3ac3d28c64af1bf465d522a2fd3bd351cc71268401ebbdf5
+generated/integer.json SHA256 e08008548d2badc67b3bb9263b223033fa374cac3d71330453f7a81f0d2d63c3
+generated/replay.mem SHA256 3154d8f968497dc69f41373ee01047ee1b10fe95d663baeb278ed7c3447d3dbe
+generated/stress.mem SHA256 b82a4e2c32d7eddb5699acfcee2184350269c6483070cd00bc9c81825165ecdc
+build/gpu/model.cuh SHA256 f5472991de2ee432e22c16f0be98f098591d857f729def80643e1279cd69352f
+nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Thu_Sep_12_02:55:00_Pacific_Daylight_Time_2024
+Cuda compilation tools, release 12.6, V12.6.77
+Build cuda_12.6.r12.6/compiler.34841621_0
+name, driver_version
+NVIDIA GeForce RTX 3070, 617.42
+nvcc -std=c++17 -O3 -arch=sm_86 -Ibuild/gpu -Xptxas=-v -Xcompiler=/EHsc cuda/benchmark.cu -o build\gpu\bench.exe
+build/gpu\model.cuh(1081): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+build/gpu\model.cuh(1091): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1101): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1111): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1121): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1131): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1141): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1151): warning #177-D: variable "part" was declared but never referenced
+  { unsigned part=0;
+             ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1080): warning #177-D: variable "d" was declared but never referenced
+  Word total=0; int d=0,f=0,r=0;
+                    ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1080): warning #177-D: variable "f" was declared but never referenced
+  Word total=0; int d=0,f=0,r=0;
+                        ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1080): warning #177-D: variable "r" was declared but never referenced
+  Word total=0; int d=0,f=0,r=0;
+                            ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=false]" at line 67 of cuda\benchmark.cu
+
+build/gpu\model.cuh(1080): warning #177-D: variable "total" was declared but never referenced
+  Word total=0; int d=0,f=0,r=0;
+       ^
+          detected during instantiation of "Word score<compact>(const Row &, const Word *, const unsigned int *) [with compact=true]" at line 68 of cuda\benchmark.cu
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z9per_eventILb1EEvPK3RowPyiPKyPKj' for 'sm_86'
+ptxas info    : Function properties for _Z9per_eventILb1EEvPK3RowPyiPKyPKj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z9per_eventILb0EEvPK3RowPyiPKyPKj' for 'sm_86'
+ptxas info    : Function properties for _Z9per_eventILb0EEvPK3RowPyiPKyPKj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 86 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z8per_warpPK3RowPyiPKyPKj' for 'sm_86'
+ptxas info    : Function properties for _Z8per_warpPK3RowPyiPKyPKj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 33 registers, used 0 barriers, 392 bytes cmem[0]
+benchmark.cu
+tmpxft_00007f9c_00000000-10_benchmark.cudafe1.cpp
+   Creating library build\gpu\bench.lib and object build\gpu\bench.exp
+build\gpu\bench.exe 0
+PASS host cross-check of three generated layouts on both fixtures
+GPU 0 NVIDIA GeForce RTX 3070 capability 8.6 SMs 46
+Selected GPU 0 driver API 13040 runtime 12060
+PASS replay thread64 4096 rows + two tail tests
+PASS replay thread32 4096 rows + two tail tests
+PASS replay warp64 4096 rows + two tail tests
+PASS stress thread64 4096 rows + two tail tests
+PASS stress thread32 4096 rows + two tail tests
+PASS stress warp64 4096 rows + two tail tests
+resident thread64 batch 1 trials 5 launches/trial 256 median_us/batch 8.4146 median_M/s 0.1188 range_M/s 0.1022..0.1220
+resident thread32 batch 1 trials 5 launches/trial 256 median_us/batch 8.4076 median_M/s 0.1189 range_M/s 0.1041..0.1271
+resident warp64 batch 1 trials 5 launches/trial 256 median_us/batch 6.9009 median_M/s 0.1449 range_M/s 0.0833..0.1561
+resident thread64 batch 32 trials 5 launches/trial 256 median_us/batch 8.9570 median_M/s 3.5726 range_M/s 2.2237..3.6895
+resident thread32 batch 32 trials 5 launches/trial 256 median_us/batch 8.4819 median_M/s 3.7728 range_M/s 0.5330..4.2564
+resident warp64 batch 32 trials 5 launches/trial 256 median_us/batch 6.8846 median_M/s 4.6480 range_M/s 2.9191..4.9911
+resident thread64 batch 256 trials 5 launches/trial 256 median_us/batch 9.5460 median_M/s 26.8175 range_M/s 14.7437..32.7073
+resident thread32 batch 256 trials 5 launches/trial 256 median_us/batch 10.8135 median_M/s 23.6741 range_M/s 21.5167..25.9031
+resident warp64 batch 256 trials 5 launches/trial 256 median_us/batch 7.0872 median_M/s 36.1212 range_M/s 21.8288..38.8689
+resident thread64 batch 4096 trials 5 launches/trial 256 median_us/batch 8.1034 median_M/s 505.4684 range_M/s 301.7978..517.1880
+resident thread32 batch 4096 trials 5 launches/trial 256 median_us/batch 9.9031 median_M/s 413.6068 range_M/s 363.2373..516.5114
+resident warp64 batch 4096 trials 5 launches/trial 256 median_us/batch 8.5527 median_M/s 478.9103 range_M/s 421.4208..496.4924
+resident thread64 batch 65536 trials 5 launches/trial 32 median_us/batch 27.7300 median_M/s 2363.3610 range_M/s 2360.6369..2378.6296
+resident thread32 batch 65536 trials 5 launches/trial 32 median_us/batch 26.7610 median_M/s 2448.9370 range_M/s 1121.2319..2457.7536
+resident warp64 batch 65536 trials 5 launches/trial 32 median_us/batch 71.4720 median_M/s 916.9465 range_M/s 725.8389..917.5756
+resident thread64 batch 1048576 trials 5 launches/trial 2 median_us/batch 366.3040 median_M/s 2862.5840 range_M/s 2814.1532..2867.8453
+resident thread32 batch 1048576 trials 5 launches/trial 2 median_us/batch 359.3280 median_M/s 2918.1583 range_M/s 2912.9700..2919.1982
+resident warp64 batch 1048576 trials 5 launches/trial 2 median_us/batch 1098.6720 median_M/s 954.4031 range_M/s 912.7831..954.7368
+roundtrip thread64 batch 1 trials 501 launches/trial 1 median_us/batch 24.9000 median_M/s 0.0402 range_M/s 0.0022..0.0515 p99_us 78.9000
+roundtrip thread32 batch 1 trials 501 launches/trial 1 median_us/batch 24.7000 median_M/s 0.0405 range_M/s 0.0041..0.0546 p99_us 45.6000
+roundtrip warp64 batch 1 trials 501 launches/trial 1 median_us/batch 24.3000 median_M/s 0.0412 range_M/s 0.0021..0.0535 p99_us 61.2000
+roundtrip thread64 batch 4096 trials 21 launches/trial 1 median_us/batch 54.2000 median_M/s 75.5720 range_M/s 18.5928..79.3798
+roundtrip thread32 batch 4096 trials 21 launches/trial 1 median_us/batch 52.4000 median_M/s 78.1679 range_M/s 15.2665..82.0842
+roundtrip warp64 batch 4096 trials 21 launches/trial 1 median_us/batch 53.8000 median_M/s 76.1338 range_M/s 44.0430..79.5340
+roundtrip thread64 batch 65536 trials 21 launches/trial 1 median_us/batch 290.0000 median_M/s 225.9862 range_M/s 141.3632..229.5482
+roundtrip thread32 batch 65536 trials 21 launches/trial 1 median_us/batch 287.7000 median_M/s 227.7928 range_M/s 125.9581..230.5171
+roundtrip warp64 batch 65536 trials 21 launches/trial 1 median_us/batch 328.6000 median_M/s 199.4400 range_M/s 191.4019..202.3965
+roundtrip thread64 batch 1048576 trials 21 launches/trial 1 median_us/batch 3751.2000 median_M/s 279.5308 range_M/s 265.5497..283.4219
+roundtrip thread32 batch 1048576 trials 21 launches/trial 1 median_us/batch 3744.8000 median_M/s 280.0085 range_M/s 274.1519..284.1361
+roundtrip warp64 batch 1048576 trials 21 launches/trial 1 median_us/batch 4368.4000 median_M/s 240.0366 range_M/s 231.9191..242.9171
+PASS CUDA benchmark. Prepared replay inputs, all results checked.

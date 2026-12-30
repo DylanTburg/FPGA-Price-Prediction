@@ -1,0 +1,57 @@
+Windows-11-10.0.26300-SP0 Intel64 Family 6 Model 158 Stepping 13, GenuineIntel
+Fixture 348d8731fb3aa3370f87cae5641146c358d5ceb205043d58d0c9f331f4df87ab
+path/net/server.h 97288fe105bf5da2d478d3955cec1cef4ddada185b612397fec97eff23cc2c12
+path/common.h e96c2798777e1dc6613d2a297d2ca276562c74a23faf0dcceb7486f86df14447
+path/gpu.cu 540b19b740a26dc40b66f803fd8e8c1cc06b08cb00284fbcde80352498aaf602
+path/cpu.cpp 6abef2407a59b6edd894f1df9b3da4f5e700cc67bc7c509d7de52ee9f0e0d0c8
+cpp/benchmark.cpp 95b51c1c8293381dba6ad4f2de8ab92d7fc77d642bf4211b47dd7a2cbe4cf1e3
+cpp/fast_avx.hpp 3c6bb1575601f21869d21fbe150ef7ce9acccff311a5d33860772f573c1b2fa1
+nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Thu_Sep_12_02:55:00_Pacific_Daylight_Time_2024
+Cuda compilation tools, release 12.6, V12.6.77
+Build cuda_12.6.r12.6/compiler.34841621_0
+nvcc -std=c++17 -arch=sm_86 -O3 -Ibuild/path -Xptxas=-v -Xcompiler=/EHsc path/gpu.cu -o build\path\gpu.exe
+ptxas info    : 34304 bytes gmem, 16 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z7predictILb0EEvPK5QuoteP5ReplyjPKjj' for 'sm_86'
+ptxas info    : Function properties for _Z7predictILb0EEvPK5QuoteP5ReplyjPKjj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 128 bytes smem, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z7predictILb1EEvPK5QuoteP5ReplyjPKjj' for 'sm_86'
+ptxas info    : Function properties for _Z7predictILb1EEvPK5QuoteP5ReplyjPKjj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 128 bytes smem, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z8validatePK5QuotejPj' for 'sm_86'
+ptxas info    : Function properties for _Z8validatePK5QuotejPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers, 376 bytes cmem[0]
+gpu.cu
+tmpxft_00006064_00000000-10_gpu.cudafe1.cpp
+   Creating library build\path\gpu.lib and object build\path\gpu.exp
+Binary 409ef667282a6ae5414f849a8d61c2a3aedcd0a4ed74f04e04608632cc3edf4b
+build\path\gpu.exe
+CUDA NVIDIA GeForce RTX 3070
+stress n=4096 resident median 20.717 us 197.707 M/s, pinned roundtrip median 96.100 us
+stress n=1 resident median 7.744 us 0.129 M/s, pinned roundtrip median 56.900 us
+PASS stress 4096 packets + one with resident history
+PASS fault 4096 packets + one with resident history
+d9_0 n=4096 resident median 20.608 us 198.758 M/s, pinned roundtrip median 93.400 us
+d9_0 n=1 resident median 6.879 us 0.145 M/s, pinned roundtrip median 53.600 us
+PASS d9_0 4096 packets + one with resident history
+d9_1 n=4096 resident median 18.048 us 226.950 M/s, pinned roundtrip median 85.100 us
+d9_1 n=1 resident median 6.969 us 0.144 M/s, pinned roundtrip median 54.100 us
+PASS d9_1 4096 packets + one with resident history
+d9_2 n=4096 resident median 18.444 us 222.084 M/s, pinned roundtrip median 86.600 us
+d9_2 n=1 resident median 6.768 us 0.148 M/s, pinned roundtrip median 53.300 us
+PASS d9_2 4096 packets + one with resident history
+d10_0 n=4096 resident median 18.041 us 227.045 M/s, pinned roundtrip median 87.000 us
+d10_0 n=1 resident median 6.938 us 0.144 M/s, pinned roundtrip median 51.900 us
+PASS d10_0 4096 packets + one with resident history
+d10_1 n=4096 resident median 17.613 us 232.556 M/s, pinned roundtrip median 84.900 us
+d10_1 n=1 resident median 6.927 us 0.144 M/s, pinned roundtrip median 50.600 us
+PASS d10_1 4096 packets + one with resident history
+d10_2 n=4096 resident median 17.776 us 230.423 M/s, pinned roundtrip median 84.900 us
+d10_2 n=1 resident median 7.008 us 0.143 M/s, pinned roundtrip median 54.000 us
+PASS d10_2 4096 packets + one with resident history
+PASS CUDA path

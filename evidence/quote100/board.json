@@ -1,0 +1,15 @@
+{
+  "mhz": 100,
+  "bit": "9a11a1710f30868c021aa4f72436d45ffd5d6a0e0d65ea58b8583db16a7c3146",
+  "sources": {
+    "generated/integer.json": "e08008548d2badc67b3bb9263b223033fa374cac3d71330453f7a81f0d2d63c3",
+    "path/engine.v": "7e8cfcae080825ea39fe92cadd35d991226cfffcea98763df9b577cfeef54aad",
+    "path/replay.v": "23bfece742c13be8e75b12476a9bbef5a02be9b28a16f270ff28706e0227034e",
+    "rtl/uart.v": "6f832ace5c2aa23b49a169f7e7980c6bbc7398ca8a7f2c280befc5b1863d2067",
+    "board/nexys.xdc": "79ed23ef62308c6231ccd097b1bc64a976284668932f3952784937ef127f815b",
+    "path/build.tcl": "021c98e3827f0945355527c70a19581724c34e12a233e3762578780147e2b3d2",
+    "board/timing.tcl": "d5d3eb6e5f6bb13200cd44733b8ac4b11bda039806d9e561b094b2a481df6be0",
+    "build\\path\\forest.v": "4335f8f59e43302a75eb4f6483440e01da710bdb36ff21f95b5e007ff744bc63",
+    "build\\path\\cuts.vh": "bf7376f4f6c312fc944b34377260b6987dbbcf5d93dbb0aff3ecc9179256643e"
+  }
+}

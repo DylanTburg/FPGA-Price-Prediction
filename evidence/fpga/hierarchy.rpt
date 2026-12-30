@@ -1,0 +1,72 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Tue Dec 22 11:53:42 2026
+| Host         : [redacted]
+| Command      : report_utilization -hierarchical -file build/twelve150/hierarchy.rpt
+| Design       : nexys_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+--------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+----------------+------------+------------+---------+------+-------+--------+--------+------------+
+|         Instance         |     Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------+----------------+------------+------------+---------+------+-------+--------+--------+------------+
+| nexys_top                |          (top) |      48536 |      48529 |       0 |    7 | 49775 |     60 |      0 |          0 |
+|   (nexys_top)            |          (top) |       2748 |       2748 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   reset_i                |   replay_reset |          4 |          4 |       0 |    0 |     6 |      0 |      0 |          0 |
+|   system_i               |         replay |      45784 |      45777 |       0 |    7 | 49769 |     60 |      0 |          0 |
+|     core_i               |    replay_core |      45692 |      45685 |       0 |    7 | 49708 |     60 |      0 |          0 |
+|       (core_i)           |    replay_core |        300 |        293 |       0 |    7 |   346 |      0 |      0 |          0 |
+|       lanes[0].bank      |    replay_bank |       3761 |       3761 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[0].bank)  |    replay_bank |        150 |        150 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_21 |       3650 |       3650 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[10].bank     |  replay_bank_0 |       3757 |       3757 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[10].bank) |  replay_bank_0 |        148 |        148 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_20 |       3647 |       3647 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[11].bank     |  replay_bank_1 |       3812 |       3812 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[11].bank) |  replay_bank_1 |        204 |        204 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_19 |       3647 |       3647 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[1].bank      |  replay_bank_2 |       3785 |       3785 |       0 |    0 |  4119 |      5 |      0 |          0 |
+|         (lanes[1].bank)  |  replay_bank_2 |        147 |        147 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_18 |       3679 |       3679 |       0 |    0 |  3842 |      0 |      0 |          0 |
+|       lanes[2].bank      |  replay_bank_3 |       3754 |       3754 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[2].bank)  |  replay_bank_3 |        147 |        147 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_17 |       3649 |       3649 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[3].bank      |  replay_bank_4 |       3822 |       3822 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[3].bank)  |  replay_bank_4 |        212 |        212 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_16 |       3648 |       3648 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[4].bank      |  replay_bank_5 |       3764 |       3764 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[4].bank)  |  replay_bank_5 |        152 |        152 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_15 |       3650 |       3650 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[5].bank      |  replay_bank_6 |       3756 |       3756 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[5].bank)  |  replay_bank_6 |        148 |        148 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_14 |       3648 |       3648 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[6].bank      |  replay_bank_7 |       3756 |       3756 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[6].bank)  |  replay_bank_7 |        147 |        147 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_13 |       3649 |       3649 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[7].bank      |  replay_bank_8 |       3916 |       3916 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[7].bank)  |  replay_bank_8 |        308 |        308 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_12 |       3646 |       3646 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[8].bank      |  replay_bank_9 |       3757 |       3757 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[8].bank)  |  replay_bank_9 |        149 |        149 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |   predictor_11 |       3646 |       3646 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|       lanes[9].bank      | replay_bank_10 |       3757 |       3757 |       0 |    0 |  4113 |      5 |      0 |          0 |
+|         (lanes[9].bank)  | replay_bank_10 |        148 |        148 |       0 |    0 |   277 |      5 |      0 |          0 |
+|         dut              |      predictor |       3648 |       3648 |       0 |    0 |  3836 |      0 |      0 |          0 |
+|     rx_i                 |            rx8 |         53 |         53 |       0 |    0 |    32 |      0 |      0 |          0 |
+|     tx_i                 |            tx8 |         41 |         41 |       0 |    0 |    29 |      0 |      0 |          0 |
++--------------------------+----------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

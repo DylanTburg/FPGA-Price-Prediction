@@ -1,0 +1,40 @@
+PASS 8192 vectors, all signed scores and classes, 5 cycles, bubbles and reset
+PASS 8192 vectors, all signed scores and classes, 5 cycles, bubbles and reset
+PASS replay and stress, 8192 ordered events, 24576 scores, 12 lanes
+PASS stress gaps=0, exact predicates and packets, latency 9
+PASS stress gaps=1, exact predicates and packets, latency 9
+PASS fault gaps=0, exact predicates and packets, latency 9
+PASS fault gaps=1, exact predicates and packets, latency 9
+PASS wide gaps=0, exact predicates and packets, latency 9
+PASS wide gaps=1, exact predicates and packets, latency 9
+PASS wide gaps=0, exact predicates and packets, latency 9
+PASS wide gaps=1, exact predicates and packets, latency 9
+PASS wide gaps=0, exact predicates and packets, latency 9
+PASS wide gaps=1, exact predicates and packets, latency 9
+PASS wide gaps=0, exact predicates and packets, latency 9
+PASS wide gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS malformed gaps=0, exact predicates and packets, latency 9
+PASS malformed gaps=1, exact predicates and packets, latency 9
+PASS full-width, equality, rolling windows and ten malformed stream cases
+PASS 64 UART packets, timing, checksum and responses
+PASS 64 UART packets, timing, checksum and responses
+PASS 134 frames: ARP, FCS/IP/UDP rejection, resets and 128 quote responses
+PASS final scores and argmax for all 40 accumulator bits

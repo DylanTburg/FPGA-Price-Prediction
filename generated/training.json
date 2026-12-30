@@ -1,0 +1,30 @@
+{
+  "train_counts": [
+    105042,
+    855629,
+    105376
+  ],
+  "imbalance_cut": 1147,
+  "catboost": "1.2.10",
+  "horizon": 10,
+  "features": [
+    "spread",
+    "bid_qty",
+    "ask_qty",
+    "imbalance",
+    "delta_bid",
+    "delta_ask",
+    "gap_ms",
+    "mid_delta_1",
+    "mid_delta_4",
+    "mid_delta_16",
+    "mid_delta_32",
+    "imbalance_4",
+    "imbalance_16",
+    "ofi_4",
+    "ofi_16",
+    "elapsed_32_ms"
+  ],
+  "training_stride": 10,
+  "dates": "2024-01-01..06"
+}

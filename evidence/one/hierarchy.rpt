@@ -1,0 +1,35 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Thu Dec 17 17:06:45 2026
+| Host         : [redacted]
+| Command      : report_utilization -hierarchical -file build/fast/hierarchy.rpt
+| Design       : nexys_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------+-----------+------------+------------+---------+------+------+--------+--------+------------+
+|    Instance    |   Module  | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------+-----------+------------+------------+---------+------+------+--------+--------+------------+
+| nexys_top      |     (top) |       6921 |       6914 |       0 |    7 | 3954 |     34 |      2 |          0 |
+|   (nexys_top)  |     (top) |          0 |          0 |       0 |    0 |    3 |      0 |      0 |          0 |
+|   system_i     |    replay |       6921 |       6914 |       0 |    7 | 3951 |     34 |      2 |          0 |
+|     (system_i) |    replay |        305 |        298 |       0 |    7 |  606 |     34 |      2 |          0 |
+|     dut        | predictor |       6455 |       6455 |       0 |    0 | 3284 |      0 |      0 |          0 |
+|     rx_i       |       rx8 |        113 |        113 |       0 |    0 |   32 |      0 |      0 |          0 |
+|     tx_i       |       tx8 |         51 |         51 |       0 |    0 |   29 |      0 |      0 |          0 |
++----------------+-----------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
