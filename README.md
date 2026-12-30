@@ -1,6 +1,6 @@
 # Predicting Price Moves on an FPGA
 
-A 64-tree CatBoost model runs directly in the lookup tables of a Nexys A7-100T. Nine clocks (60 ns at 150 MHz) separate a normalized quote arriving at the application interface from a registered mock order or a response explaining why no order was issued. All 32,768 replies matched the Python reference across eight streams. The FPGA returned 28,619 predictions, 256 warmup replies and 3,893 error replies after an intentional sequence fault in the eighth stream. In a separate mock trading test, the model lost 2,638 ticks over 2,723 trades before fees.
+A 64-tree CatBoost model runs directly in the lookup tables of a Nexys A7-100T. Nine clocks (60 ns at 150 MHz) separate a normalized quote arriving at the application interface from a registered mock order or a response explaining why no order was issued. All 24 bytes of each of the 32,768 replies matched the Python reference across eight streams. The FPGA returned 28,619 predictions and 4,149 status-only replies. In a separate mock trading test, the model lost 2,638 ticks over 2,723 trades before fees.
 
 [Article PDF](docs/FPGA-Price-Prediction.pdf) · [Read the article](docs/report.md) · [Editable Word copy](docs/FPGA-Price-Prediction.docx) · [Run the quote experiment](path/README.md) · [Audit the results](evidence/README.md)
 
@@ -17,6 +17,8 @@ I wanted to find out how long a small learned model would take on a market data 
 ## One quote at a time
 
 The [Verilog engine](path/engine.v) checks the packet, updates rolling state, evaluates the model and applies spread, size and halt checks. The [Python generator](path/specialize.py) compiles each imbalance threshold into an exact multiply and compare. The FPGA accepts one application packet per clock during local replay. RAM priming, serial transport and network processing sit outside the nine cycles.
+
+One feature compares the current midpoint with the midpoint 32 updates ago. Each stream starts with 32 warmup replies, for 256 in total. I deliberately broke the sequence at index 203 in the eighth stream, after 171 predictions. The FPGA blocked orders and returned 3,893 error replies until reset.
 
 | Local quote replay | Initial | Optimized |
 |---|---:|---:|
@@ -56,7 +58,7 @@ Using only the bits each score needed reduced the generated leaf LUT count from 
 
 ## Twelve lanes with prepared inputs
 
-The separate [five-cycle predictor](generated/twelve.v) matched 24,576 scores and 8,192 classes. With a local bank per lane, twelve copies at 150 MHz produce one group per cycle. A 4,096-input burst took 346 periods including fill and padding, or **1,775.723 million useful predictions/s**. One input still takes 33.33 ns from prepared features to scores and class.
+The separate [five-cycle predictor](generated/twelve.v) matched 24,576 scores and 8,192 classes. With the features already calculated, the predictor has no quote history to maintain. Each of the twelve lanes reads from its own memory bank, so all twelve can work independently. At 150 MHz the FPGA accepts one group per cycle. Counting from zero, the last group entered on edge 341 and came out on edge 346. A 4,096-input burst took 346 periods including fill and padding, or **1,775.723 million useful predictions/s**. One input still takes 33.33 ns from prepared features to scores and class.
 
 ![Prepared feature throughput with different test lengths](docs/figures/comparison.png)
 
